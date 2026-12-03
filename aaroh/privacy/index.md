@@ -4,7 +4,11 @@ title: Aaroh privacy notice
 
 # Aaroh privacy notice
 
-**Version 0.2 · Effective 9 November 2026 · For Aaroh test builds (internal and closed testing on Google Play)**
+**Version 0.3 · Effective 3 December 2026 · For Aaroh test builds (internal and closed testing on Google Play)**
+
+**In Aaroh's test programme?** If your app is labelled "Test version · test server", the
+[test programme addendum](https://ank1018.github.io/docs/aaroh/privacy/test/) also applies. It covers your test account and the test server, and
+where it differs from this notice, the addendum applies.
 
 Aaroh is a food diary and packaged-food guide for adults in India. It is made by Ankur Singh, an individual
 developer in India ("we", "us"). This notice explains what data Aaroh uses, where it goes, why, how long
@@ -13,7 +17,8 @@ it is kept, and what you can do about it. Some features described here (meal rem
 ## 1. The short version
 
 - **Aaroh has no accounts and no Aaroh server.** Your profile, targets and food diary are stored only on your phone.
-  We can't see them.
+  We can't see them. The test programme is the exception: its builds have test accounts on a test server (see the
+  [test programme addendum](https://ank1018.github.io/docs/aaroh/privacy/test/)).
 - **A few things do leave your phone:**
   - When you scan or type a barcode, the barcode goes to **Open Food Facts** to find the product.
   - Google's **ML Kit**, which reads barcodes and labels on your phone, sends Google basic technical data. It does
@@ -193,12 +198,13 @@ ingredients: always read the pack if you have an allergy.
 
 ## 11. Changes
 
-This is version 0.2, for test builds. If we change what leaves your phone, we update this notice and tell you in
+This is version 0.3, for test builds. If we change what leaves your phone, we update this notice and tell you in
 the app before the change takes effect. Earlier versions: <https://github.com/ank1018/docs/commits/main/aaroh/privacy>.
 
 ## 12. How to delete your data
 
-Aaroh has no accounts, so there is nothing to sign in to or close.
+Aaroh has no accounts, so there is nothing to sign in to or close. If you're in Aaroh's test programme and have a
+test account, see "Deleting a test account" in the [test programme addendum](https://ank1018.github.io/docs/aaroh/privacy/test/).
 
 1. **Everything on your phone:** open Aaroh → Profile → Data and privacy → **Delete all my data**, and confirm.
    This erases your profile, targets, diary, water log, recipes, saved meals, foods you added, favourites, your

@@ -4,7 +4,8 @@ title: Delete your Aaroh data
 
 # How to delete your Aaroh data
 
-Aaroh has no accounts, so there is nothing to sign in to or close.
+Aaroh has no accounts, so there is nothing to sign in to or close. If you're in Aaroh's test programme and have a
+test account, see "Deleting a test account" in the [test programme addendum](https://ank1018.github.io/docs/aaroh/privacy/test/).
 
 1. **Everything on your phone:** open Aaroh → Profile → Data and privacy → **Delete all my data**, and confirm.
    This erases your profile, targets, diary, water log, recipes, saved meals, foods you added, favourites, your
@@ -17,4 +18,15 @@ Aaroh has no accounts, so there is nothing to sign in to or close.
 3. **Emails you sent us:** write to [writetoankurs@gmail.com](mailto:writetoankurs@gmail.com) and we'll delete them within 30 days.
 4. **Open Food Facts:** to ask about their logs, contact Open Food Facts (see their privacy policy).
 
-The full privacy notice is at <https://ank1018.github.io/docs/aaroh/privacy/>.
+## Deleting a test account
+
+If you're in Aaroh's test programme and have a test account:
+1. **In the app:** Profile → Account → **Delete account**, and confirm.
+2. **Or by email:** write to [writetoankurs@gmail.com](mailto:writetoankurs@gmail.com) from the address you signed up with, with the subject "Delete my test
+   account". We delete it within 7 days and reply to confirm.
+
+This deletes your email, name, password and everything the test server holds about you. Backup copies are
+overwritten within 14 days. Your diary on your phone isn't affected. To erase that too: Profile → Data and privacy →
+**Delete all my data**.
+
+The full privacy notice is at <https://ank1018.github.io/docs/aaroh/privacy/>, and the test programme addendum at <https://ank1018.github.io/docs/aaroh/privacy/test/>.
